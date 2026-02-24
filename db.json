@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "name": "Amirjon Jumakhonzod",
+      "job": "middle",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "David Gadoev",
+      "job": "midle"
+    },
+    {
+      "id": "3",
+      "name": "Panjsher Zursho",
+      "job": "junoir"
+    },
+    {
+      "id": "4",
+      "name": "Ali begmatzoda",
+      "job": "junoir"
+    },
+    {
+      "name": "Sherdilova Sabrina",
+      "job": "Cenoir",
+      "id": "5"
+    }
+  ]
+}

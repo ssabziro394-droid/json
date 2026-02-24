@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="lop">
+        <input type="text" name="srch" class="srch" placeholder="  🔍">
+        <button class="delet">Delete Selected</button>
+        <button class="add">+Add User new</button>
+    </div>
+
+
+
+    <dialog class="dialog">
+
+        <form class="addForm">
+            <input type="text" name="name" class="name" placeholder="User Name">
+            <input type="text" name="job" class="name" placeholder="Job User">
+            <button type="submit" class="aww">Add</button>
+            <button class="closes" type="button">Close</button>
+        </form>
+
+    </dialog>
+
+
+    <table>
+        <thead>
+            <tr>
+                <th>chek</th>
+                <th>id</th>
+                <th>Name</th>
+                <th>job</th>
+                <th>Actoins</th>
+            </tr>
+        </thead>
+        <tbody class="box"></tbody>
+    </table>
+
+    <dialog class="dialog1">
+        <div class="info"></div>
+        <button class="res">Close</button>
+    </dialog>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>

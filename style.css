@@ -1,0 +1,113 @@
+table {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    font-size: 30px;
+    border-radius: 0px 0px 10px 10px;
+    border: 1px solid gray;
+
+}
+
+td {
+    border-bottom: 1px solid gray;
+}
+
+
+.add {
+    width: 150px;
+    border-radius: 10px;
+    border: none;
+}
+
+.add:hover {
+    background-color: rgb(86, 86, 238);
+    height: 40px;
+    width: 200px;
+}
+
+
+.addForm {
+    width: 700px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.dialog {
+    background-color: rgb(33, 34, 34);
+    border-radius: 10px;
+}
+
+.name {
+    height: 30px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: none;
+    outline: none;
+}
+
+.name:hover {
+    border: 3px solid red;
+    height: 35px;
+}
+
+.closes {
+    height: 33px;
+    background-color: aqua;
+    border: none;
+    border-radius: 10px;
+}
+
+.aww {
+    margin-bottom: 15px;
+    background-color: aqua;
+    height: 33px;
+    border: none;
+    border-radius: 10px;
+}
+
+.aww:hover {
+    background-color: blue;
+    color: black;
+}
+
+.closes:hover {
+    background-color: blue;
+    color: black;
+}
+
+.lop {
+    width: 80%;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    background-color: aqua;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 10px 10px 0px 0px;
+}
+
+
+.srch {
+    width: 150px;
+    height: 30px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+}
+
+.srch:hover {
+    border: 3px dashed red;
+}
+.delet{
+    border-radius: 10px;
+    width: 140px;
+    border: none;
+    background-color:black ;
+    color: white;
+}
+.delet:hover{
+    background-color: rgb(87, 82, 210);
+    width: 200px;
+    height: 40px;
+}
